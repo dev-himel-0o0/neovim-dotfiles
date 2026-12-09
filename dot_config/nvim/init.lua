@@ -9,3 +9,4 @@ require("config.autocmds")
 
 -- Load plugins.
 require("plugins")
+require("config.lsp")
