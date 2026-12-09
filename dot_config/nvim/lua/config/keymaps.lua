@@ -29,3 +29,28 @@ keymap("v", "K", ":m '<-2<CR>gv=gv", { desc = "Move selection up" })
 
 -- Keep cursor centered when joining lines
 keymap("n", "J", "mzJ`z", { desc = "Join lines and keep cursor position" })
+
+-- Snacks navigation
+keymap("n", "<leader>ff", function()
+  Snacks.picker.files()
+end, { desc = "Find Files" })
+
+keymap("n", "<leader>fg", function()
+  Snacks.picker.git_files()
+end, { desc = "Find Git Files" })
+
+keymap("n", "<leader>/", function()
+  Snacks.picker.grep()
+end, { desc = "Search Project" })
+
+keymap("n", "<leader>fb", function()
+  Snacks.picker.buffers()
+end, { desc = "Find Buffers" })
+
+keymap("n", "<leader>fr", function()
+  Snacks.picker.recent()
+end, { desc = "Recent Files" })
+
+keymap("n", "<leader>e", function()
+  Snacks.explorer.open()
+end, { desc = "File Explorer" })

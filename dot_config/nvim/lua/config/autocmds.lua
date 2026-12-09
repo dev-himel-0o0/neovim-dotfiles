@@ -19,3 +19,11 @@ autocmd("BufWritePre", {
     vim.fn.winrestview(view)
   end,
 })
+
+-- Enable Treesitter syntax highlighting.
+autocmd("FileType", {
+  desc = "Enable Treesitter highlighting",
+  callback = function(args)
+    pcall(vim.treesitter.start, args.buf)
+  end,
+})
