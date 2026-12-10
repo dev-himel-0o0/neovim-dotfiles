@@ -17,6 +17,10 @@ keymap("n", "<C-j>", "<C-w>j", { desc = "Move to lower window" })
 keymap("n", "<C-k>", "<C-w>k", { desc = "Move to upper window" })
 keymap("n", "<C-l>", "<C-w>l", { desc = "Move to right window" })
 
+-- LSP navigation
+keymap("n", "gd", vim.lsp.buf.definition, { desc = "Go to Definition" })
+keymap("n", "K", vim.lsp.buf.hover, { desc = "Hover Documentation" })
+
 -- Window management
 keymap("n", "<leader>sv", "<cmd>vsplit<CR>", { desc = "Split window vertically" })
 keymap("n", "<leader>sh", "<cmd>split<CR>", { desc = "Split window horizontally" })
